@@ -1,6 +1,9 @@
 # My Day
 
 **My Day** is a personal life management app designed to help you organize your daily activities, build habits, track goals, and stay consistent.
+## Download
+
+[Download My Day for Android](https://github.com/gaminggeek1901-oss/myday/releases/latest)
 
 ## Features
 
