@@ -76,7 +76,9 @@ myday/
 ├── package-lock.json
 └── README.md
 ```
+Screenshots
 
+Home Dashboard
 ## Project Status
 
 My Day is an independently developed personal project.
