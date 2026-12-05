@@ -26,43 +26,50 @@
 ## Installation
 
 ### Requirements
-- Node.js and npm
-- Android Studio
-- Android SDK
+-nstallation
 
-### Setup
+For Users
 
-1. Clone the repository:
+A downloadable Android APK is not currently attached to the latest release. Once an APK is published, users will be able to download and install it directly.
 
-   ```bash
-   git clone https://github.com/gaminggeek1901-oss/myday.git
-   ```
+Check the Releases page for future downloads.
 
-2. Enter the project folder:
+For Developers
 
-   ```bash
-   cd myday
-   ```
+Requirements
 
-3. Install dependencies:
+Node.js
 
-   ```bash
-   npm install
-   ```
+npm (included with Node.js)
 
-4. Sync the Android project:
+Android Studio
 
-   ```bash
-   npx cap sync android
-   ```
+Android SDK
 
-5. Open the Android project:
+Setup
 
-   ```bash
-   npx cap open android
-   ```
+Clone the repository:
 
-6. Build and run the app using Android Studio.
+git clone https://github.com/gaminggeek1901-oss/myday.git
+
+Enter the project folder:
+
+cd myday
+
+Install dependencies:
+
+npm install
+
+Sync the Android project:
+
+npx cap sync android
+
+Open the Android project:
+
+npx cap open android
+
+Build and run the app using Android Studio.
+   
 
 ## Project Structure
 
@@ -84,6 +91,31 @@ Goals section
 Workout section
 Life section
 ## Project Status
+## Roadmap
+
+Here are some ideas for future development of My Day.
+
+### Planned
+- [ ] Publish a downloadable Android APK.
+- [ ] Improve the first-time user experience.
+- [ ] Add more customization options.
+- [ ] Improve the app's visual design.
+
+### Future Ideas
+- [ ] Add data backup and restore options.
+- [ ] Explore additional reminder features.
+- [ ] Improve calendar functionality.
+- [ ] Add more detailed progress tracking.
+
+### Completed
+- [x] Initial Android app.
+- [x] Daily dashboard.
+- [x] Goal and habit tracking.
+- [x] School organization.
+- [x] Taekwondo tracking.
+- [x] Workout tracking.
+- [x] Health logging.
+- [x] Calendar and reviews.
 
 My Day is an independently developed personal project.
 
