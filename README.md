@@ -79,6 +79,10 @@ myday/
 Screenshots
 
 Home Dashboard
+School section
+Goals section
+Workout section
+Life section
 ## Project Status
 
 My Day is an independently developed personal project.
